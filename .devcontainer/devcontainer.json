@@ -1,0 +1,22 @@
+{
+  // Python 3.11 の公式 Dev Container イメージ
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+
+  "features": {
+    // Git、curl、wget などの一般的な開発ユーティリティをインストール
+    "ghcr.io/devcontainers/features/common-utils:2": {}
+  },
+  
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        // Python のデバッグ、IntelliSense、フォーマットなどの機能を提供
+        "ms-python.python",
+        // Python の高速な型チェックとコード補完を提供する言語サーバー
+        "ms-python.vscode-pylance",
+        // Anthropic Claude による AI アシスタント機能を VSCode に統合
+        "anthropic.claude-code"
+      ]
+    }
+  }
+}
